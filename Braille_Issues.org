@@ -1,0 +1,324 @@
+#+COLUMNS: %60ITEM %PRIORITY(Prio) %EFFORT{:} %Days %Systematik %Topic
+#+PROPERTY: Systematik_ALL neu alt
+#+PROPERTY: Topic_ALL xslt dictionary schema
+#+PROPERTY: Effort_ALL 0 2:00 4:00 8:00 16:00 24:00 
+
+
+[[mu4e:msgid:5031f9bd-b157-a4fb-a18a-7d2a6f78fa1e@sbs.ch][Daisy Producer und Neue deutsche Brailleregeln]]
+
+* [[mu4e:msgid:5031f9bd-b157-a4fb-a18a-7d2a6f78fa1e@sbs.ch][Daisy Producer und Neue deutsche Brailleregeln]]
+
+#+BEGIN: columnview :hlines 1 :id global :indent t :skip-empty-rows t
+| ITEM                                                                                                  | Prio | EFFORT |  Days | Systematik | Topic      |
+|-------------------------------------------------------------------------------------------------------+------+--------+-------+------------+------------|
+| [[mu4e:msgid:5031f9bd-b157-a4fb-a18a-7d2a6f78fa1e@sbs.ch][Daisy Producer und Neue deutsche Brailleregeln]]                                                        | B    | 186:00 | 23.25 |            |            |
+| \_  Neue Regeln                                                                                       | B    |  66:00 |  8.25 |            |            |
+| \_    (brl:time) Änderung bei Zeitangaben mit "Gliederungs"-Doppelpunkt:                              | B    |   8:00 |  1.00 | neu        |            |
+| \_    (dtb:sup)                                                                                       | B    |   4:00 |  0.50 | neu        |            |
+| \_    Silbentrennung 1:                                                                               | B    |   4:00 |  0.50 | neu        |            |
+| \_    Silbentrennung 2:                                                                               | C    |        |  0.00 | neu        |            |
+| \_    Liblouis-Verhalten bei Case-Wechsel:                                                            | B    |   8:00 |  1.00 | neu        |            |
+| \_    Binnengrossschreibung:                                                                          | B    |   2:00 |  0.25 | neu        |            |
+| \_    Dictionary und Wortersatzstrich                                                                 | B    |  16:00 |  2.00 | neu        |            |
+| \_    Maintenance cost                                                                                | B    |  24:00 |  3.00 | neu        |            |
+| \_  Alte Regeln                                                                                       | B    | 120:00 | 15.00 |            |            |
+| \_    Alternative Hervorhebung                                                                        | B    |   8:00 |  1.00 | alt        |            |
+| \_    Bullet-Sign bei dtb:list[@type='ul']                                                            | B    |   4:00 |  0.50 | alt        |            |
+| \_    Probleme mit Akzentbuchstaben                                                                   | B    |  16:00 |  2.00 | alt        |            |
+| \_    XMLP/HYPHENATIONS/ 1:                                                                           | B    |   2:00 |  0.25 | alt        |            |
+| \_    XMLP/HYPHENATIONS/ 2:                                                                           | B    |  16:00 |  2.00 | alt        |            |
+| \_    Dictionary und Hyphenation (DP-GUI):                                                            | B    |   8:00 |  1.00 | alt        |            |
+| \_    Die weiteren Redmine-Issues:                                                                    | B    |  66:00 |  8.25 |            |            |
+| \_      [[http://redmine.sbszh.ch/issues/2665][Leerzeichen nach Operator vor Zahl mit Masseinheit]]                                            | B    |   4:00 |  0.50 | alt        | xslt       |
+| \_      [[http://redmine.sbszh.ch/issues/2647][Output von note-Elementen (Fussnoten) nicht in der selben Reihenfolge]]                         | B    |   4:00 |  0.50 | alt        | xslt       |
+| \_      [[http://redmine.sbszh.ch/issues/2634][Fehlender Pt. 6 (Apo) nach röm. Zahlen]]                                                        | B    |   2:00 |  0.25 | alt        | xslt       |
+| \_      [[http://redmine.sbszh.ch/issues/2613][Fehlerhafte Übersetzung bei mixed emphasis]]                                                    | B    |   8:00 |  1.00 | alt        | xslt       |
+| \_      [[http://redmine.sbszh.ch/issues/2574][Zahl mit Masseinheit (measure)]]                                                                | B    |   2:00 |  0.25 | alt        | xslt       |
+| \_      [[http://redmine.sbszh.ch/issues/2532][Satzzeichen nach noteref werden weggelassen]]                                                   | B    |   2:00 |  0.25 | alt        | xslt       |
+| \_      [[http://redmine.sbszh.ch/issues/2432][Anpassung Striche nach Bandende und Buchende]]                                                  | B    |   2:00 |  0.25 | alt        | xslt       |
+| \_      [[http://redmine.sbszh.ch/issues/2424][Aus aneinanderliegenden Blockelementen (ohne Whitespace) resultiert im Dictionary ein Eintrag]] | B    |   8:00 |  1.00 | alt        | dictionary |
+| \_      [[http://redmine.sbszh.ch/issues/2361][Whitespace zwischen BRL:DATE und BRL:TIME innerhalb BRIDGEHEAD oder HD wird getilgt]]           | B    |   2:00 |  0.25 | alt        | xslt       |
+| \_      [[http://redmine.sbszh.ch/issues/2116][SPAN mit Attribut BRL:ACCENTS ist nicht erlaubt innerhalb BRL:EMPH]]                            | B    |   8:00 |  1.00 | alt        | schema     |
+| \_      [[http://redmine.sbszh.ch/issues/1940][Schema soll BRL:SELECT auch in BRL:EMPH erlauben]]                                              | B    |   8:00 |  1.00 | alt        | schema     |
+| \_      [[http://redmine.sbszh.ch/issues/1171][@value in brl:time und brl:date]]                                                               | C    |  16:00 |  2.00 | alt        | schema     |
+#+TBLFM: $4=$-1/8;t
+#+END:
+
+** Neue Regeln
+*** TODO (brl:time) Änderung bei Zeitangaben mit "Gliederungs"-Doppelpunkt:
+    :PROPERTIES:
+    :SYSTEMATIK: neu
+    :EFFORT:   8:00
+    :END:
+
+  Hinzufügen von @brl:render mit den Werten 
+  - 'standard' [default]: Ersetzen eines allfälligen
+    Gliederungs-Doppelpunkts mit &#xNNNN;
+  - 'compact': Bisherige Art der Transformation. 
+  Definieren von &#xNNN; in ~sbs-de-special.cti~ als punctuation mit
+  dot-pattern 6-25.
+
+  - [ ] default auf ":" ändern
+  - [ ] neues attribute @brl:render="period|colon" (colon is default)
+  - [ ] send numbers separately to liblouis
+  - [ ] reserve unicode
+    - add this to sbs-de-special.cti
+
+*** TODO (dtb:sup)
+    :PROPERTIES:
+    :SYSTEMATIK: neu
+    :EFFORT:   4:00
+    :END:
+  "Exponent" wird jetzt mit dem gleichen Zeichen wie "oberer Index" 
+  geschrieben, d.h. XSLT entsprechend anpassen; "Exponent" aus 
+  ~sbs-de-special.cti~ entfernen.
+
+  - [ ] Remove ~sign sbs-de-special.cti~
+  - [ ] xslt sup-matches adapt ([[file:~/src/dtbook2sbsform/xsl/dtbook2sbsform.xsl::<xsl:template%20match="dtb:sup%5Bmatches(.,%20'^%5B-%5D*\d+$')%5D">][dtbook2sbsform.xsl]])
+
+*** TODO Silbentrennung 1:
+    :PROPERTIES:
+    :SYSTEMATIK: neu
+    :EFFORT:   4:00
+    :END:
+  Werden die Trennmarken bei ausgeschalteter Hyphenation nach wie vor mit 
+  den Liblouis-Tabellen entfernt oder sind diese mittlerweile überflüssig, 
+  da in den Übersetzungstabellen keine Trennmarken mehr vorhanden sind? 
+  Auskommmentierte pass2-Regeln zur Silbentrennung in sbs-de-special.mod 
+  entfernen.
+
+  - seems like hyphenation is done with an external jar
+  - [ ] [[file:~/src/sbs-braille-tables/tables/sbs-de-hyph-new.mod][file:~/src/sbs-braille-tables/tables/sbs-de-hyph-new.mod]]
+  - [ ] and friends
+  - [ ] sbs-de-special.cti also has some very old rules to deal with this
+    - remove
+
+*** TODO [#C] Silbentrennung 2:
+    :PROPERTIES:
+    :SYSTEMATIK: neu
+    :END:
+  Ein Gedankenstrich darf neu auch am Zeilenanfang stehen, d.h. muss
+  nicht mehr zwingend am davorstehenden Wort "kleben". Muss dies in den
+  Java-Bindings korrigiert werden?
+
+  - delay this issue
+
+*** TODO Liblouis-Verhalten bei Case-Wechsel:
+    :PROPERTIES:
+    :SYSTEMATIK: neu
+    :EFFORT:   8:00
+    :END:
+  Die "pass2"-Lösung und DP-Option "Grossschreibung einschalten" beissen 
+  sich: XSLT ruft sbs-de-capsign.mod vor sbs-de-core.mod auf; wird daher 
+  wohl nicht funktionieren, da der zweite capsletter-opcode den ersten 
+  überschreibt ... d.h.: Ebenfalls separate Tabelle für diejenigen mit 
+  virtual dots?
+
+  - [ ] Take ~capsign~ and ~pass2~ into a separate table
+  - [ ] add a separate table for ~vform~
+
+*** TODO Binnengrossschreibung:
+    :PROPERTIES:
+    :SYSTEMATIK: neu
+    :EFFORT:   2:00
+    :END:
+  Neu kann ein Einzelbuchstabe mitten im Wort markiert werden, ohne dass 
+  dabei aufs Kürzen verzichtet werden muss. Die einfachste Markup-Lösung 
+  scheint der Gebrauch einer Entity (enthält ein brl:select mit 
+  Spezialzeichen in brl:when-brl) zu sein, z.B.: Schüler&bg;Innen
+  Voraussetzung dafür ist Beheben dieser Bugs:
+  - [[redmine:2194]]
+  - [[redmine:2349]]
+
+  - [ ] try to use the xslt2 processor also for GD
+
+*** TODO Dictionary und Wortersatzstrich
+    :PROPERTIES:
+    :SYSTEMATIK: neu
+    :EFFORT:   16:00
+    :END:
+  - [[redmine:1777]]
+  - [ ] change word recognition in Python
+    - recognize words with Wortersatzstrich
+  - [ ] add word to dictionary with the same dummy char that the correct
+    uses
+
+*** TODO Maintenance cost
+    :PROPERTIES:
+    :SYSTEMATIK: neu
+    :EFFORT:   24:00
+    :END:
+  - we need to regenerate the patterns periodically
+  - usually works without manual interaction
+  - what to do when there is a conflict
+
+** Alte Regeln
+*** TODO Alternative Hervorhebung
+    :PROPERTIES:
+    :SYSTEMATIK: alt
+    :EFFORT:   8:00
+    :END:
+  - [[redmine:1675]]
+  - [[redmine:2376]]
+
+  - [ ] additional value: "emph2"
+
+*** TODO Bullet-Sign bei dtb:list[@type='ul']
+    :PROPERTIES:
+    :SYSTEMATIK: alt
+    :EFFORT:   4:00
+    :END:
+  - [[redmine:2677]]
+
+*** TODO Probleme mit Akzentbuchstaben
+    :PROPERTIES:
+    :SYSTEMATIK: alt
+    :EFFORT:   16:00
+    :END:
+  - [[redmine:2657]]
+    - Hauptproblem, since it crashes
+  - [[redmine:2662]]
+  - [[redmine:2425]]
+
+  - the problem is that
+    https://en.wikipedia.org/wiki/Dotted_and_dotless_I seems to have "i"
+    as lowercase
+  - this leads to problems in the dictionary where we only keep
+    lowercase words
+  - 3 szenarios:
+    1. add this as an exception in translation, dictionary and hyphenation
+       - seems a bit heavy handed
+    2. ignore
+       - not very nice as the user believes that by fixing it in the
+	 dictionary the translation is correct, which it might not be
+    3. do not show the thing in the dictionary
+       - you are not fooled into believing that the word has been fixed
+       - add a separate warning in the info xsl script
+  - [ ] think this through
+
+*** TODO XMLP/HYPHENATIONS/ 1:
+    :PROPERTIES:
+    :SYSTEMATIK: alt
+    :EFFORT:   2:00
+    :END:
+  Es würde sich lohnen, bereits vorgenommene Trenn-Korrekturen mit dem 
+  Stock des gesamten Wörterbuchs zu vergleichen, um wiederkehrende 
+  Problemstellen zu verbessern. Dazu brauchen wir die Liste der bisher 
+  korrigierten Trennungen und das (unkorrigiert) vorgetrennte Wörterbuch, 
+  beides sowohl mit den Regeln nach alter und neuer Rechtschreibung.
+
+  - [ ] Dump of dictionary with a hyphenated column
+  - [ ] Dump of hyphenation tool
+    - old and new spelling
+
+*** TODO XMLP/HYPHENATIONS/ 2:
+    :PROPERTIES:
+    :SYSTEMATIK: alt
+    :EFFORT:   16:00
+    :END:
+  Das "Korrigierte Trennungen"-Feld soll sämtliche in den 
+  Liblouis-Tabellen definierten Akzentbuchstaben sowie den Apostroph 
+  "fressen".
+
+  - [ ] adapt regexp
+  - [ ] check if rest of tool chain still works
+
+*** TODO Dictionary und Hyphenation (DP-GUI):
+    :PROPERTIES:
+    :SYSTEMATIK: alt
+    :EFFORT:   8:00
+    :END:
+  Da noch immer recht viele Trennfehler gefunden werden, müssen 
+  verdächtige Wörter mühsam vom Dictionary- ins Hyphenation-GUI kopiert 
+  werden. Eine grosse Erleichterung wäre es, wenn die Eingabewörter 
+  bereits vorgetrennt im Dictionary angezeigt würden. So müssten nur noch 
+  die wirklich falschen behandelt (sprich: kopiert und korrigiert) werden. 
+  Am bequemsten und schnellsten ginge dies natürlich im gleichen GUI. Mit 
+  EINEM submit liessen sich Korrekturen an Übersetzung als auch an 
+  Trennstellen erledigen.
+
+  - Minimal-Variante :: einfach Trennung anzeigen
+  - maximal :: submit both at the same time from the same window
+
+***  Die weiteren Redmine-Issues:
+**** TODO [[redmine:2665][Leerzeichen nach Operator vor Zahl mit Masseinheit]]
+     :PROPERTIES:
+     :SYSTEMATIK: alt
+     :TOPIC:    xslt
+     :EFFORT:   4:00
+     :END:
+  soll getilgt werden.
+**** TODO [[redmine:2647][Output von note-Elementen (Fussnoten) nicht in der selben Reihenfolge]]
+     :PROPERTIES:
+     :SYSTEMATIK: alt
+     :TOPIC:    xslt
+     :EFFORT:   4:00
+     :END:
+  wie noteref-Elemente.
+**** TODO [[redmine:2634][Fehlender Pt. 6 (Apo) nach röm. Zahlen]]
+     :PROPERTIES:
+     :SYSTEMATIK: alt
+     :TOPIC:    xslt
+     :EFFORT:   2:00
+     :END:
+  wenn unmittelbar Text folgt.
+**** TODO [[redmine:2613][Fehlerhafte Übersetzung bei mixed emphasis]]
+     :PROPERTIES:
+     :TOPIC:    xslt
+     :SYSTEMATIK: alt
+     :EFFORT:   8:00
+     :END:
+  wenn Fortsetzungspunkte vorkommen.
+**** TODO [[redmine:2574][Zahl mit Masseinheit (measure)]] 
+     :PROPERTIES:
+     :TOPIC:    xslt
+     :SYSTEMATIK: alt
+     :EFFORT:   2:00
+     :END:
+  ergibt falsches Resultat, wenn Zahl einen Punkt als
+  Tausendertrennzeichen hat
+**** TODO [[redmine:2532][Satzzeichen nach noteref werden weggelassen]]
+     :PROPERTIES:
+     :TOPIC:    xslt
+     :SYSTEMATIK: alt
+     :EFFORT:   2:00
+     :END:
+  , wenn sie letzter Textknoten im Block sind
+**** TODO [[redmine:2432][Anpassung Striche nach Bandende und Buchende]]
+     :PROPERTIES:
+     :TOPIC:    xslt
+     :SYSTEMATIK: alt
+     :EFFORT:   2:00
+     :END:
+**** TODO [[redmine:2424][Aus aneinanderliegenden Blockelementen (ohne Whitespace) resultiert im Dictionary ein Eintrag]]
+     :PROPERTIES:
+     :TOPIC:    dictionary
+     :SYSTEMATIK: alt
+     :EFFORT:   8:00
+     :END:
+  statt zwei
+**** TODO [[redmine:2361][Whitespace zwischen BRL:DATE und BRL:TIME innerhalb BRIDGEHEAD oder HD wird getilgt]]
+     :PROPERTIES:
+     :SYSTEMATIK: alt
+     :TOPIC:    xslt
+     :EFFORT:   2:00
+     :END:
+**** TODO [[redmine:2116][SPAN mit Attribut BRL:ACCENTS ist nicht erlaubt innerhalb BRL:EMPH]]
+     :PROPERTIES:
+     :SYSTEMATIK: alt
+     :TOPIC:    schema
+     :EFFORT:   8:00
+     :END:
+**** TODO [[redmine:1940][Schema soll BRL:SELECT auch in BRL:EMPH erlauben]]
+     :PROPERTIES:
+     :SYSTEMATIK: alt
+     :TOPIC:    schema
+     :EFFORT:   8:00
+     :END:
+**** TODO [#C] [[redmine:1171][@value in brl:time und brl:date]]
+     :PROPERTIES:
+     :SYSTEMATIK: alt
+     :TOPIC:    schema
+     :EFFORT:   16:00
+     :END:
+
